@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mohammed Yasmeen | AI & Software Engineer Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { darkMode: 'class' }
+  </script>
+  <style>
+    .glass { background: rgba(30, 41, 59, 0.7); backdrop-filter: blur(10px); }
+  </style>
+</head>
+<body class="bg-slate-950 text-slate-100 font-sans min-h-screen">
+
+  <!-- Sticky Navbar -->
+  <nav class="sticky top-0 z-50 glass border-b border-slate-800 px-6 py-4 flex justify-between items-center">
+    <span class="text-xl font-extrabold text-indigo-400 tracking-wider">M. YASMEEN</span>
+    <div class="space-x-6 text-sm font-semibold hidden md:flex">
+      <a href="#projects" class="hover:text-indigo-400 transition">Projects</a>
+      <a href="#labs" class="hover:text-indigo-400 transition">Labs & Arcade</a>
+      <a href="#certs" class="hover:text-indigo-400 transition">Certifications</a>
+      <a href="#skills" class="hover:text-indigo-400 transition">Skills</a>
+    </div>
+    <a href="mailto:yasmeen129m@gmail.com" class="bg-indigo-600 hover:bg-indigo-500 text-white px-4 py-2 rounded-lg text-sm font-bold transition">Get In Touch</a>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="max-w-5xl mx-auto px-6 py-20 text-center">
+    <span class="bg-indigo-900/50 text-indigo-300 text-xs font-bold px-3 py-1.5 rounded-full border border-indigo-700">CSE Undergraduate @ GRIET</span>
+    <h1 class="text-4xl md:text-6xl font-black mt-6 tracking-tight">
+      Mohammed Yasmeen
+    </h1>
+    <p class="text-slate-400 text-lg md:text-xl max-w-2xl mx-auto mt-4">
+      Specializing in AI/ML pipelines (LLMs, GraphRAG), secure backend tools, and data analytics.
+    </p>
+
+    <!-- Socials & Resume -->
+    <div class="flex flex-wrap justify-center gap-4 mt-8">
+      <a href="https://github.com" target="_blank" class="bg-slate-800 hover:bg-slate-700 px-5 py-2.5 rounded-xl border border-slate-700 font-medium text-sm">GitHub Profile</a>
+      <a href="https://linkedin.com" target="_blank" class="bg-slate-800 hover:bg-slate-700 px-5 py-2.5 rounded-xl border border-slate-700 font-medium text-sm">LinkedIn</a>
+      <a href="https://leetcode.com" target="_blank" class="bg-slate-800 hover:bg-slate-700 px-5 py-2.5 rounded-xl border border-slate-700 font-medium text-sm">LeetCode</a>
+    </div>
+  </section>
+
+  <!-- Featured Projects -->
+  <section id="projects" class="max-w-5xl mx-auto px-6 py-12">
+    <h2 class="text-2xl md:text-3xl font-extrabold mb-8 text-indigo-400">⚡ Flagship Projects</h2>
+    
+    <div class="grid gap-8">
+      <!-- FinAudit -->
+      <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 md:p-8 hover:border-indigo-500/50 transition">
+        <div class="flex flex-wrap justify-between items-start gap-4">
+          <div>
+            <span class="text-xs font-bold uppercase text-indigo-400">AI & LLMs</span>
+            <h3 class="text-2xl font-bold mt-1">FinAudit — AI-Powered Document Review</h3>
+          </div>
+          <div class="flex gap-2">
+            <span class="bg-slate-800 text-xs px-2.5 py-1 rounded-md text-slate-300">Llama-3</span>
+            <span class="bg-slate-800 text-xs px-2.5 py-1 rounded-md text-slate-300">ChromaDB</span>
+            <span class="bg-slate-800 text-xs px-2.5 py-1 rounded-md text-slate-300">GraphRAG</span>
+          </div>
+        </div>
+        <p class="text-slate-400 mt-4 text-sm leading-relaxed">
+          Designed an AI auditing engine to verify legal contracts against regulatory frameworks (RBI, GDPR, HIPAA). Built a Two-Agent LLM pipeline with GraphRAG and vector search to eliminate hallucinations and generate evidence-backed risk reports.
+        </p>
+      </div>
+
+      <!-- SecureLedger -->
+      <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 md:p-8 hover:border-indigo-500/50 transition">
+        <div class="flex flex-wrap justify-between items-start gap-4">
+          <div>
+            <span class="text-xs font-bold uppercase text-emerald-400">Backend & MCP</span>
+            <h3 class="text-2xl font-bold mt-1">SecureLedger — Agentic Financial Tool Server</h3>
+          </div>
+          <div class="flex gap-2">
+            <span class="bg-slate-800 text-xs px-2.5 py-1 rounded-md text-slate-300">FastMCP</span>
+            <span class="bg-slate-800 text-xs px-2.5 py-1 rounded-md text-slate-300">Python</span>
+            <span class="bg-slate-800 text-xs px-2.5 py-1 rounded-md text-slate-300">JSON-RPC</span>
+          </div>
+        </div>
+        <p class="text-slate-400 mt-4 text-sm leading-relaxed">
+          Constructed a Model Context Protocol (MCP) server exposing real-time financial APIs directly to LLMs. Features deterministic risk-ratio calculators that guarantee 0% math error in AI outputs.
+        </p>
+      </div>
+
+      <!-- KeyKeeper -->
+      <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 md:p-8 hover:border-indigo-500/50 transition">
+        <div class="flex flex-wrap justify-between items-start gap-4">
+          <div>
+            <span class="text-xs font-bold uppercase text-amber-400">Web Security</span>
+            <h3 class="text-2xl font-bold mt-1">KeyKeeper — Secure Password Manager</h3>
+          </div>
+          <div class="flex gap-2">
+            <span class="bg-slate-800 text-xs px-2.5 py-1 rounded-md text-slate-300">Flask</span>
+            <span class="bg-slate-800 text-xs px-2.5 py-1 rounded-md text-slate-300">SQLAlchemy</span>
+            <span class="bg-slate-800 text-xs px-2.5 py-1 rounded-md text-slate-300">SQLite</span>
+          </div>
+        </div>
+        <p class="text-slate-400 mt-4 text-sm leading-relaxed">
+          Developed a web password manager with authentication, password generators, and structured relational schemas using SQLAlchemy.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Labs & Ongoing Learning Vault -->
+  <section id="labs" class="max-w-5xl mx-auto px-6 py-12">
+    <h2 class="text-2xl md:text-3xl font-extrabold mb-8 text-indigo-400">🧪 Ongoing Labs, Dashboards & Explorations</h2>
+    <div class="grid md:grid-cols-2 gap-6">
+      <div class="bg-slate-900/60 p-6 rounded-xl border border-slate-800">
+        <h4 class="font-bold text-lg text-indigo-300">Google Cloud Arcade & Cloud Labs</h4>
+        <p class="text-slate-400 text-sm mt-2">Active participant in hands-on cloud challenges, practicing deployment, storage, and serverless architectures.</p>
+      </div>
+      <div class="bg-slate-900/60 p-6 rounded-xl border border-slate-800">
+        <h4 class="font-bold text-lg text-indigo-300">Kaggle AI Agents Exploration</h4>
+        <p class="text-slate-400 text-sm mt-2">Experimenting with multi-agent systems, prompt framing, and automated problem-solving workflows.</p>
+      </div>
+      <div class="bg-slate-900/60 p-6 rounded-xl border border-slate-800 col-span-1 md:col-span-2">
+        <h4 class="font-bold text-lg text-indigo-300">Power BI & Business Analytics Dashboards</h4>
+        <p class="text-slate-400 text-sm mt-2">Designed interactive business reports analyzing data trends, data modeling, and automated KPI tracking.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Certifications Grid -->
+  <section id="certs" class="max-w-5xl mx-auto px-6 py-12">
+    <h2 class="text-2xl md:text-3xl font-extrabold mb-8 text-indigo-400">📜 Certifications & Coding Milestones</h2>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+      <div class="bg-slate-900 p-4 rounded-xl border border-slate-800 text-sm font-semibold">Oracle Data Platform (SQL)</div>
+      <div class="bg-slate-900 p-4 rounded-xl border border-slate-800 text-sm font-semibold">Microsoft Power BI for Business Applications</div>
+      <div class="bg-slate-900 p-4 rounded-xl border border-slate-800 text-sm font-semibold">NPTEL Data Science for Engineers</div>
+      <div class="bg-slate-900 p-4 rounded-xl border border-slate-800 text-sm font-semibold">ISRO Remote Sensing Data Analytics</div>
+      <div class="bg-slate-900 p-4 rounded-xl border border-slate-800 text-sm font-semibold">Cisco Python Essentials 2</div>
+      <div class="bg-slate-900 p-4 rounded-xl border border-slate-800 text-sm font-semibold">Smart Interviews — Smart Coder Certificate</div>
+    </div>
+  </section>
+
+</body>
+</html>

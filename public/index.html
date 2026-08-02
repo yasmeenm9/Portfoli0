@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mohammed Yasmeen | Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { darkMode: 'class' }
+  </script>
+  <style>
+    .glass { background: rgba(15, 23, 42, 0.8); backdrop-filter: blur(12px); }
+  </style>
+</head>
+<body class="bg-slate-950 text-slate-100 font-sans min-h-screen">
+
+  <!-- Navigation -->
+  <nav class="sticky top-0 z-40 glass border-b border-slate-800 px-6 py-4 flex justify-between items-center">
+    <span class="text-lg font-bold text-indigo-400">Mohammed Yasmeen</span>
+    <div class="space-x-6 text-sm font-semibold hidden md:flex">
+      <a href="#projects" class="hover:text-indigo-400 transition">Projects</a>
+      <a href="#micro-projects" class="hover:text-indigo-400 transition">Micro-Projects</a>
+      <a href="#skills" class="hover:text-indigo-400 transition">Skills</a>
+      <a href="#certs" class="hover:text-indigo-400 transition">Certificates & Interests</a>
+    </div>
+    <a href="mailto:yasmeen129m@gmail.com" class="bg-indigo-600 hover:bg-indigo-500 text-white px-4 py-2 rounded-lg text-sm font-bold transition">Contact</a>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="max-w-4xl mx-auto px-6 py-16 text-center">
+    <span class="bg-indigo-950 text-indigo-400 text-xs font-bold px-3 py-1.5 rounded-full border border-indigo-800">Final-Year CSE Undergraduate</span>
+    <h1 class="text-4xl md:text-5xl font-extrabold mt-6 tracking-tight">Computer Science Undergraduate & Aspiring Engineer</h1>
+    <p class="text-slate-400 text-base md:text-lg max-w-2xl mx-auto mt-4 leading-relaxed">
+      Building projects, analyzing data, and exploring intelligent systems through hands-on practice.
+    </p>
+
+    <!-- Interactive Stats Counter -->
+    <div class="grid grid-cols-3 gap-4 max-w-md mx-auto my-8 p-4 bg-slate-900 border border-slate-800 rounded-xl">
+      <div>
+        <span class="text-2xl font-black text-indigo-400">3</span>
+        <p class="text-xs text-slate-400 mt-1">Projects</p>
+      </div>
+      <div>
+        <span class="text-2xl font-black text-indigo-400">2</span>
+        <p class="text-xs text-slate-400 mt-1">Micro-Projects</p>
+      </div>
+      <div>
+        <span class="text-2xl font-black text-indigo-400">16</span>
+        <p class="text-xs text-slate-400 mt-1">Certificates</p>
+      </div>
+    </div>
+
+    <!-- Quick Links -->
+    <div class="flex flex-wrap justify-center gap-3">
+      <a href="https://github.com/yasmeenm9" target="_blank" rel="noopener noreferrer" class="bg-slate-900 hover:bg-slate-800 px-4 py-2 rounded-lg border border-slate-800 text-sm">GitHub</a>
+      <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="bg-slate-900 hover:bg-slate-800 px-4 py-2 rounded-lg border border-slate-800 text-sm">LinkedIn</a>
+      <a href="https://leetcode.com" target="_blank" rel="noopener noreferrer" class="bg-slate-900 hover:bg-slate-800 px-4 py-2 rounded-lg border border-slate-800 text-sm">LeetCode</a>
+    </div>
+  </section>
+
+  <!-- Projects Section (Rendered dynamically via script.js) -->
+  <section id="projects" class="max-w-4xl mx-auto px-6 py-10">
+    <h2 class="text-2xl font-extrabold mb-6 text-indigo-400">🚀 Flagship Projects</h2>
+    <div id="projects-container" class="grid gap-6">
+      <!-- Injected dynamically from server.js API by script.js -->
+    </div>
+  </section>
+
+  <!-- Project Details Modal -->
+  <div id="projectModal" class="hidden fixed inset-0 bg-slate-950/80 backdrop-blur-sm z-50 flex items-center justify-center p-4">
+    <div class="bg-slate-900 border border-slate-800 rounded-2xl max-w-xl w-full p-6 relative max-h-[90vh] overflow-y-auto">
+      <div class="flex justify-between items-center mb-4">
+        <h3 id="modalTitle" class="text-lg font-bold text-slate-100">Project Details</h3>
+        <button onclick="closeModal()" class="text-slate-400 hover:text-white font-bold text-sm bg-slate-800 hover:bg-slate-700 px-3 py-1 rounded-lg">
+          ✕ Close
+        </button>
+      </div>
+      <div id="modalDesc"></div>
+    </div>
+  </div> 
+
+  <!-- Micro-Projects & Technical Labs Section -->
+<section id="micro-projects" class="max-w-4xl mx-auto px-6 py-10">
+  <h2 class="text-2xl font-extrabold mb-6 text-indigo-400">🧪 Micro-Projects</h2>
+  
+  <div class="grid md:grid-cols-2 gap-4">
+    <!-- Smart Crop Health Analyzer Card -->
+    <div class="bg-slate-900/80 border border-slate-800 p-5 rounded-xl flex flex-col justify-between hover:border-indigo-500/40 transition">
+      <div>
+        <div class="flex items-center justify-between mb-2">
+          <!-- Updated Tag -->
+          <span class="text-[10px] font-bold text-indigo-400 bg-indigo-500/10 px-2 py-0.5 rounded">Machine Learning</span>
+        </div>
+        <h4 class="font-bold text-slate-100 text-sm">Smart Crop Health Analyzer</h4>
+        <!-- Updated Description -->
+        <p class="text-slate-400 text-xs mt-2 leading-relaxed">Deep learning prototype classifying crop leaf diseases and health using TensorFlow Lite and Flask.</p>
+        <div class="flex flex-wrap gap-1 mt-3">
+          <span class="text-[10px] bg-slate-800 text-slate-300 px-2 py-0.5 rounded">Python</span>
+          <span class="text-[10px] bg-slate-800 text-slate-300 px-2 py-0.5 rounded">TFLite</span>
+          <span class="text-[10px] bg-slate-800 text-slate-300 px-2 py-0.5 rounded">Flask</span>
+        </div>
+      </div>
+      <a href="https://github.com/yasmeenm9" target="_blank" rel="noopener noreferrer" 
+         class="mt-4 text-xs text-indigo-400 font-bold hover:underline inline-block">
+        View Code / Repo ↗
+      </a>
+    </div>
+
+    <!-- Power BI & Data Analytics Card -->
+    <div class="bg-slate-900/80 border border-slate-800 p-5 rounded-xl flex flex-col justify-between hover:border-indigo-500/40 transition">
+      <div>
+        <div class="flex items-center justify-between mb-2">
+          <span class="text-[10px] font-bold text-indigo-400 bg-indigo-500/10 px-2 py-0.5 rounded">Data Analytics</span>
+        </div>
+        <h4 class="font-bold text-slate-100 text-sm">Data Analytics & Interactive Dashboards</h4>
+        <p class="text-slate-400 text-xs mt-2 leading-relaxed">Exploratory analytics suite processing 100k+ row datasets in Excel to build interactive Power BI and Tableau dashboards.</p>
+        <div class="flex flex-wrap gap-1 mt-3">
+          <span class="text-[10px] bg-slate-800 text-slate-300 px-2 py-0.5 rounded">Power BI</span>
+          <span class="text-[10px] bg-slate-800 text-slate-300 px-2 py-0.5 rounded">Tableau</span>
+          <span class="text-[10px] bg-slate-800 text-slate-300 px-2 py-0.5 rounded">Excel</span>
+        </div>
+      </div>
+      <a href="https://github.com/yasmeenm9/data_dashboards" target="_blank" rel="noopener noreferrer" 
+         class="mt-4 text-xs text-indigo-400 font-bold hover:underline inline-block">
+        View Repository ↗
+      </a>
+    </div>
+  </div>
+</section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="max-w-4xl mx-auto px-6 py-10">
+    <h2 class="text-2xl font-extrabold mb-6 text-indigo-400">🛠️ Technical Skills</h2>
+    <div class="bg-slate-900 border border-slate-800 p-6 rounded-xl space-y-4 text-sm">
+      <div>
+        <span class="font-bold text-indigo-300">Languages:</span> Python, Java, C, R, SQL
+      </div>
+      <div>
+        <span class="font-bold text-indigo-300">Frameworks & Tools:</span> Flask, Streamlit, TensorFlow Lite, FastMCP, Git, Power BI
+      </div>
+      <div>
+        <span class="font-bold text-indigo-300">Databases:</span> SQLite, Relational Schemas
+      </div>
+    </div>
+  </section>
+
+  <!-- Certifications Section -->
+  <section id="certs" class="max-w-4xl mx-auto px-6 py-12">
+    <div class="flex flex-col md:flex-row md:items-center justify-between mb-6 gap-4">
+      <div>
+        <h2 class="text-2xl font-extrabold text-indigo-400">📜 Certificates & Interests</h2>
+        <p class="text-xs text-slate-400 mt-1">Milestones, core technical certifications, virtual internships, and hackathons.</p>
+      </div>
+
+      <!-- Category Filter Tabs -->
+      <div class="flex flex-wrap gap-2 text-xs font-semibold">
+        <button onclick="filterCertCategory('all', this)" class="cert-filter-btn bg-indigo-600 text-white px-3 py-1.5 rounded-lg transition">All</button>
+        <button onclick="filterCertCategory('technical', this)" class="cert-filter-btn bg-slate-800 text-slate-400 px-3 py-1.5 rounded-lg transition">Core Technical</button>
+        <button onclick="filterCertCategory('internship', this)" class="cert-filter-btn bg-slate-800 text-slate-400 px-3 py-1.5 rounded-lg transition">Internships</button>
+        <button onclick="filterCertCategory('hackathon', this)" class="cert-filter-btn bg-slate-800 text-slate-400 px-3 py-1.5 rounded-lg transition">Hackathons</button>
+      </div>
+    </div>
+
+    <!-- Certificates Container -->
+    <div id="certs-container" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+      <!-- Rendered via script.js -->
+    </div>
+  </section>
+
+  <!-- External JS Script File -->
+  <script src="script.js"></script>
+</body>
+</html>
