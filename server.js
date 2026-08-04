@@ -8,6 +8,19 @@ const PORT = 3000;
 app.use(express.json());
 app.use(express.static('public'));
 
+// Example in server.js
+app.get('/api/hero', (req, res) => {
+  res.json({
+    name: "Mohammed Yasmeen",
+    status: "Final-Year CS Student",
+    title: "CSE Student & Aspiring Engineer",
+    bio: "Building projects, analyzing data, and exploring intelligent systems through hands-on practice.",
+    github: "https://github.com/yasmeenm9",
+    linkedin: "https://linkedin.com/in/yasmeenm9", // Ensure this is present
+    leetcode: "https://leetcode.com/u/yasmeenm9"    // Ensure this is present
+  });
+});
+
 // 1. Projects Data (Database Placeholder)
 // 🚀 Main Flagship Projects Dataset
 const projects = [
@@ -24,7 +37,7 @@ const projects = [
       "Dynamic intent routing to Llama 3 models on Groq LPUs",
       "Auditable PDF reports with confidence scores and evidence trails"
     ],
-    githubUrl: "https://github.com/yasmeenm9/complisense",
+    githubUrl: "https://github.com/Soumya-c0/FinAudit",
     liveUrl: "https://finaudit-aj9scmhuwmu8jpoukw4glg.streamlit.app/",
     screenshots: [],
     codeSnippet: `# Two-Agent Verification Pipeline Snippet
@@ -110,8 +123,8 @@ const miniProjects = [
     tag: "Machine Learning",
     tech: ["Python", "TensorFlow Lite", "Flask", "NumPy", "HTML/CSS"],
     summary: "Deep learning prototype detecting leaf diseases in Potato and Tomato crops using TFLite with automated treatment suggestions.",
-    linkText: "View Code / Repo ↗",
-    linkUrl: "https://github.com/yasmeenm9/smart-crop-health" // Replace with your actual repo link if different
+    linkText: "View Repository ↗",
+    linkUrl: "https://github.com/yasmeenm9/smart-crop-health-analyzer" 
   },
   {
     id: "data-analytics",
@@ -130,7 +143,31 @@ app.get('/api/projects', (req, res) => {
 });
 
 app.get('/api/micro-projects', (req, res) => {
-  res.json(microProjects);
+  res.json(miniProjects);
+});
+
+// Technical Skills Dataset (Core CS + Engineering Focused)
+const skills = [
+  { 
+    category: "Languages", 
+    items: ["Java (DSA)", "Python", "JavaScript", "SQL", "R", "HTML/CSS"] 
+  },
+  { 
+    category: "DSA & Core CS", 
+    items: ["Data Structures & Algorithms", "Object-Oriented Programming (OOP)", "Database Management Systems (DBMS)", "Operating Systems", "Computer Networks"] 
+  },
+  { 
+    category: "Backend, Web & DB", 
+    items: ["Node.js", "Express", "Flask", "Astro", "React", "REST APIs", "FastMCP", "SQLite", "SQLAlchemy"] 
+  },
+  { 
+    category: "AI, Tools & Analytics", 
+    items: ["Llama-3", "ChromaDB", "GraphRAG", "TensorFlow Lite", "Git / GitHub", "Power BI", "Tableau"] 
+  }
+];
+// Skills Endpoint
+app.get('/api/skills', (req, res) => {
+  res.json(skills);
 });
 
 // 📬 Contact Form Submission Endpoint
@@ -138,6 +175,33 @@ app.post('/api/contact', (req, res) => {
   const { name, email, message } = req.body;
   console.log(`📩 New Contact Message: From ${name} (${email}): ${message}`);
   res.json({ success: true, message: "Thank you! Your message was received." });
+});
+
+//eduaction
+const education = [
+  {
+    id: 1,
+    title: "Bachelor of Technology in Computer Science & Engineering",
+    duration: "2023 – 2027",
+    subtitle: "CSE | GRIET"
+  },
+  {
+    id: 2,
+    title: "Intermediate (10+2)",
+    duration: "2021 – 2023",
+    subtitle: "MPC | Sri Chaitanya Junior Kalasala"
+  },
+  {
+    id: 3,
+    title: "Secondary Schooling",
+    duration: "2021",
+    subtitle: "Geetanjali Vidyalaya High School"
+  }
+];
+
+// Endpoint
+app.get('/api/education', (req, res) => {
+  res.json(education);
 });
 
 // 📜 Certifications & Achievements Dataset (Organized & Filtered)
@@ -221,7 +285,7 @@ const certificatesData = [
     driveUrl: "https://drive.google.com/file/d/171H-DT3lAgNgg3mHawbTmZ5HFWef47SX/view?usp=drive_link"
   },
   {
-    title: "AI & Machine Learning Internship (6 Weeks)",
+    title: "AI & ML Internship (6 Weeks)",
     issuer: "AICTE / Edunet Foundation",
     category: "internship",
     driveUrl: "https://drive.google.com/file/d/1Wj9C-atYT335guzjsLS8KWQoVoo_NZGb/view?usp=drive_link"
@@ -257,6 +321,16 @@ const certificatesData = [
 // 📡 API Route to serve certificates
 app.get('/api/certificates', (req, res) => {
   res.json(certificatesData);
+});
+
+const contact = {
+  email: "yasmeen129m@gmail.com",   // <-- Put your real email here
+  phone: "+91 9491929256"               // <-- Put your real phone number here
+};
+
+// Contact API Endpoint
+app.get('/api/contact', (req, res) => {
+  res.json(contact);
 });
 
 // Serve the index.html on root path

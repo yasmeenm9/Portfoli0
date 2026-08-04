@@ -1,11 +1,57 @@
 ---
-import Welcome from '../components/Welcome.astro';
 import Layout from '../layouts/Layout.astro';
+import Hero from '../components/Hero.jsx';
+import Projects from '../components/Projects.jsx';
+import MicroProjects from '../components/MicroProjects.jsx';
+import Education from '../components/Education.jsx';
+import Skills from '../components/Skills.jsx';
+import Certificates from '../components/Certificates.jsx';
+import Footer from '../components/Footer.jsx';
 
-// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
-// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
+// Dynamic backend API fetches
+let education = [];
+let projects = [];
+let microProjects = [];
+let skills = [];
+let certificates = [];
+let contactData = null;
+
+try {
+  // Use 127.0.0.1 to prevent Node IPv6 localhost resolution failures
+  const [resEdu, resProj, resMicro, resSkills, resCerts, resContact] = await Promise.all([
+    fetch('http://127.0.0.1:3000/api/education'),
+    fetch('http://127.0.0.1:3000/api/projects'),
+    fetch('http://127.0.0.1:3000/api/micro-projects'),
+    fetch('http://127.0.0.1:3000/api/skills'),
+    fetch('http://127.0.0.1:3000/api/certificates'),
+    fetch('http://127.0.0.1:3000/api/contact')
+  ]);
+
+  if (resEdu.ok) education = await resEdu.json();
+  if (resProj.ok) projects = await resProj.json();
+  if (resMicro.ok) microProjects = await resMicro.json();
+  if (resSkills.ok) skills = await resSkills.json();
+  if (resCerts.ok) certificates = await resCerts.json();
+  if (resContact.ok) contactData = await resContact.json();
+} catch (error) {
+  console.error("❌ API Fetch Failed:", error.message);
+}
 ---
 
-<Layout>
-	<Welcome />
+<Layout title="Mohammed Yasmeen | Portfolio">
+  <main>
+    <Hero client:load />
+    <Projects client:load initialProjects={projects} />
+    <MicroProjects client:load initialMicroProjects={microProjects} />
+    <Education client:load initialEducation={education} />
+    <Skills client:load initialSkills={skills} />
+    <Certificates client:load initialCerts={certificates} />
+  </main>
+  <Footer client:load contactData={contactData} />
 </Layout>
+<!-- Bottom of index.astro -->
+<style is:global>
+  html {
+    scroll-behavior: smooth;
+  }
+</style>
