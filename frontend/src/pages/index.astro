@@ -8,6 +8,9 @@ import Skills from '../components/Skills.jsx';
 import Certificates from '../components/Certificates.jsx';
 import Footer from '../components/Footer.jsx';
 
+// Live Render backend URL
+const API_BASE = "https://portfoli0-backend.onrender.com";
+
 // Dynamic backend API fetches
 let education = [];
 let projects = [];
@@ -17,14 +20,13 @@ let certificates = [];
 let contactData = null;
 
 try {
-  // Use 127.0.0.1 to prevent Node IPv6 localhost resolution failures
   const [resEdu, resProj, resMicro, resSkills, resCerts, resContact] = await Promise.all([
-    fetch('http://127.0.0.1:3000/api/education'),
-    fetch('http://127.0.0.1:3000/api/projects'),
-    fetch('http://127.0.0.1:3000/api/micro-projects'),
-    fetch('http://127.0.0.1:3000/api/skills'),
-    fetch('http://127.0.0.1:3000/api/certificates'),
-    fetch('http://127.0.0.1:3000/api/contact')
+    fetch(`${API_BASE}/api/education`),
+    fetch(`${API_BASE}/api/projects`),
+    fetch(`${API_BASE}/api/micro-projects`),
+    fetch(`${API_BASE}/api/skills`),
+    fetch(`${API_BASE}/api/certificates`),
+    fetch(`${API_BASE}/api/contact`)
   ]);
 
   if (resEdu.ok) education = await resEdu.json();
