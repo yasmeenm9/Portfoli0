@@ -5,7 +5,7 @@ export default function Hero({ heroData = {} }) {
   const [isOpen, setIsOpen] = useState(false);
 
   // Resume PDF Link
-  const RESUME_LINK = `${import.meta.env.BASE_URL}resume_wop (1).pdf`;
+  const RESUME_LINK = `${import.meta.env.BASE_URL}Resume_MM.pdf`;
 
   // Dynamic Social Links from Props or Defaults
   const githubUrl = heroData.github || "https://github.com/yasmeenm9";
