@@ -50,6 +50,14 @@ def audit_contract_clause(clause_text, regulatory_rule):
     return verdict`
   },
   {
+  title: "Schedula",
+  category: "Full-Stack",
+  description: "Healthcare appointment scheduling and digital prescription platform with dedicated patient and doctor portals, role-based authentication, and RESTful appointment management.",
+  tech: ["Next.js", "TypeScript", "React", "Tailwind CSS"],
+  github: "https://github.com/yasmeenm9/app-schedula",
+  live: "https://app-schedula.vercel.app" // Replace with your live Vercel URL or leave "" if not deployed yet
+},
+  {
     id: "keykeeper",
     title: "KeyKeeper — Secure Password Manager",
     tag: "Web Security",
