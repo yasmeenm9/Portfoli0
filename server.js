@@ -50,12 +50,19 @@ def audit_contract_clause(clause_text, regulatory_rule):
     return verdict`
   },
   {
-  title: "Schedula",
-  category: "Full-Stack",
-  description: "Healthcare appointment scheduling and digital prescription platform with dedicated patient and doctor portals, role-based authentication, and RESTful appointment management.",
+  id: "schedula",
+  title: "Schedula — Healthcare Appointment & Prescription Platform",
+  tag: "Full-Stack",
   tech: ["Next.js", "TypeScript", "React", "Tailwind CSS"],
-  github: "https://github.com/yasmeenm9/app-schedula",
-  live: "https://app-schedula.vercel.app" // Replace with your live Vercel URL or leave "" if not deployed yet
+  summary: "Healthcare appointment scheduling and digital prescription platform with dedicated patient and doctor portals, role-based authentication, and RESTful appointment management.",
+  architecture: "Next.js App Router -> Role-Based Auth (Doctor / Patient) -> Appointment REST API -> Digital Prescription Flow",
+  highlights: [
+    "Dedicated patient and doctor portals with role-based login and signup flows",
+    "End-to-end appointment booking, status tracking, and schedule management",
+    "Digital prescription generation and structured patient profile views"
+  ],
+  githubUrl: "https://github.com/yasmeenm9/app-schedula",
+  liveUrl: "https://app-schedula.vercel.app" // Leave as "" if not deployed yet so the Demo button hides cleanly
 },
   {
     id: "keykeeper",
